@@ -1,0 +1,1 @@
+As a scrum master I want to be able to log in with my Phabricator account to create new sprints for my project.
