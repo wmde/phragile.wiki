@@ -1,0 +1,1 @@
+As a scrum master I want to see a sprint overview containing a burndown chart, pie charts with task information and a sortable list of tasks so that I can track my team's status on the current sprint.
