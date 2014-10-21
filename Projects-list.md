@@ -1,0 +1,1 @@
+As a developer I want to see a projects list so that I can select my project.
