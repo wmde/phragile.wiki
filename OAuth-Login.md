@@ -1,1 +1,1 @@
-As a scrum master I want to be able to log in with my Phabricator account to create new sprints for my project.
+As a scrum master I want to be able to log in with my Phabricator account so that I can take actions on Phragile that need authentication.
