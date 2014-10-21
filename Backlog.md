@@ -1,6 +1,4 @@
-# Backlog
-
-* Scrum master OAuth login
+* [Scrum master OAuth login](OAuth Login)
 * Add API certificate
 * Create sprints
 * Projects list
