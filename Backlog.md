@@ -5,4 +5,5 @@
 * [Projects list](Projects list)
 * [Past sprints](Past sprints)
 * [Update sprint snapshot](Update sprint snapshot)
+* [Create projects](Create projects)
 * [Story overview](Story overview)
