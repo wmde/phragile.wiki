@@ -1,0 +1,1 @@
+As a product owner I want to see a story overview so that I can estimate the level of completion of that story.
