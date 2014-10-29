@@ -4,4 +4,4 @@
 * [Sprint overview](Sprint overview)
 * [Projects list](Projects list)
 * [Past sprints](Past sprints)
-* [Update sprint snapshot](Sprint snapshot)
+* [Update sprint snapshot](Update sprint snapshot)
