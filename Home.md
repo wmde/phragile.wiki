@@ -1,1 +1,4 @@
-Welcome to the phragile wiki!
+Welcome to the Phagile wiki!
+
+* [Backlog](Backlog)
+* [Activating Phabricator OAuth](Activating Phabricator OAuth)
