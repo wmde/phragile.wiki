@@ -1,0 +1,1 @@
+As a scrum master I want to see task information diagrams so that I can see the percentage of tasks in review, open and closed.
