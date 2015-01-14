@@ -1,7 +1,7 @@
 - [x] [Scrum master OAuth login](OAuth Login)
 - [x] [Add API certificate](Add API Certificate)
 - [x] [Create sprints](Create sprints)
-- [ ] [Sprint overview](Sprint overview)
+- [x] [Sprint overview](Sprint overview)
 - [x] [Projects list](Projects list)
 - [ ] [Past sprints (Snapshots)](Past sprints (Snapshots))
 - [ ] [Update sprint snapshot](Update sprint snapshot)
