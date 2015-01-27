@@ -4,6 +4,6 @@
 - [x] [Sprint overview](Sprint overview)
 - [x] [Projects list](Projects list)
 - [x] [Past sprints (Snapshots)](Past sprints (Snapshots))
-- [ ] [Update sprint snapshot](Update sprint snapshot)
+- [x] [Update sprint snapshot](Update sprint snapshot)
 - [ ] [Create projects](Create projects)
 - [ ] [Story overview](Story overview)
